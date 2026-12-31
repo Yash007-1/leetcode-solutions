@@ -340,6 +340,7 @@ repository for the leetcode problem solutions that i practice
 | [0547-number-of-provinces](https://github.com/Yash007-1/leetcode-solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Yash007-1/leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Yash007-1/leetcode-solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/Yash007-1/leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3310-remove-methods-from-project](https://github.com/Yash007-1/leetcode-solutions/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
